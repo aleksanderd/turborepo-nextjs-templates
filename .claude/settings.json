@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm list:*)",
+      "Bash(pnpm --version:*)",
+      "Bash(pnpm self-update:*)",
+      "Bash(npm install:*)",
+      "Bash(corepack:*)",
+      "Bash(mise use:*)",
+      "Bash(node --version:*)",
+      "Bash(pnpm outdated:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm add:*)"
+    ]
+  }
+}
