@@ -5,10 +5,11 @@
     "build": "turbo run build",
     "dev": "turbo run dev",
     "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "format": "biome format --write . && prettier --write \"**/*.{scss,md}\"",
     "check-types": "turbo run check-types"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.4.4",
     "prettier": "^3.8.1",
     "turbo": "^2.8.10",
     "typescript": "catalog:"
